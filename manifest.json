@@ -1,0 +1,572 @@
+{
+ "slug": "the-weighing",
+ "artist": "Artist TBC",
+ "album": "THE WEIGHING",
+ "subtitle": "Multiple takes",
+ "year": 2026,
+ "cover": "artwork/cover.jpg",
+ "total_duration": 1918.4,
+ "track_count": 9,
+ "explicit": false,
+ "status": "COMPLETE (machine-picked from multiple takes; audio unauditioned by a human)",
+ "description": "Nine tracks, each with two or more takes, from the Master Brief v2 album THE WEIGHING (private links logged 14 November 2026). This is not a Fare Evaders album. AI-assisted music; music and vocals generated with Suno.",
+ "released": null,
+ "selection_summary": "None of the twenty-two clips is liked in Suno. Each track was picked by measurement across all of its takes: no clipping first, then the cleaner ending, then the quieter non-digital ending (ties keep the earlier label, A before B before C before D). On track 09 the preferred take P (the first Studio export) does not clip and does not end cut off on a bed, so it was preferred. The other takes are offered as alternates. Take 1 is A and take 2 is B; tracks 01, 03 and 08 have extra alternates C (and D on 03). The song-page titles match the queue. Durations were checked against the listed M:SS values (see the production log). The notes below are what the measurements found; a flag is a reason for a human to listen, not a verdict.",
+ "links": {},
+ "credits": {
+  "band": "Artist: not recorded as a performer name anywhere locally (the ledger lists it as Master Brief v2, not Fare Evaders), so it is shown as TBC. This is not a Fare Evaders album.",
+  "producer_writer": "Producer: TBC. No producer credit is recorded in any local file. Master Brief v2 states that Claude wrote these lyrics.",
+  "voice_and_music": "Generated with Suno (Studio multitrack mixdowns of the original clips), using a private album persona named Weighing Embalmer Narrator on most takes. No human vocalist or live band.",
+  "artwork": "No artwork for this album exists locally. The cover is a labelled placeholder drawn for the archive (the title THE WEIGHING in linen-coloured type on a dark slate field above a thin rule); it is not official artwork.",
+  "lyrics": "Lyrics are held locally from Master Brief v2 (the THE WEIGHING section). They are shown unchanged in the player. That brief says Claude wrote these lyrics."
+ },
+ "audio_note": "MP3 320 kbps 48 kHz, mastered here from Suno Studio Multitrack mixdowns (WAV 48 kHz 32-bit float, kept untouched) to about -11.5 LUFS with a look-ahead peak limiter; true peak at or below -1.0 dBTP on the MP3s.",
+ "alternates": "Each track offers its other take or takes as alternates.",
+ "tracks": [
+  {
+   "n": 1,
+   "title": "Mask On",
+   "src": "audio/01-mask-on.mp3",
+   "download": "audio/01-mask-on.mp3",
+   "duration": 278.14,
+   "note": "Machine pick, take C of A/B/C",
+   "lyrics_file": "lyrics/01.txt",
+   "suno_id": "efc9a7b6-61c3-475a-8aa2-948716f62c3d",
+   "suno_url": "https://suno.com/song/efc9a7b6-61c3-475a-8aa2-948716f62c3d",
+   "selection": "Machine pick: take C, because it does not clip, while take A has 6 samples at or over full scale (peak +0.5 dBFS), and its ending is cleaner: it ends quietly (last 250 ms at about -61 dB, not cut off), while take B ends on a bed at about -34 dB and is cut off. Takes A and B are the alternates.",
+   "selection_rule": "machine pick",
+   "winner_take": "C",
+   "liked": false,
+   "flags": [],
+   "alternates": [
+    {
+     "label": "Other take (A)",
+     "src": "audio/alt/01-mask-on-take-a.mp3",
+     "duration": 243.65,
+     "suno_id": "11d21a04-4e05-49ef-9251-62f70af6eea8",
+     "suno_url": "https://suno.com/song/11d21a04-4e05-49ef-9251-62f70af6eea8",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -42 dB, not cut off); 6 source samples at or over full scale",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.2
+    },
+    {
+     "label": "Other take (B)",
+     "src": "audio/alt/01-mask-on-take-b.mp3",
+     "duration": 222.19,
+     "suno_id": "de1abc6b-0017-4d23-9703-524dc15f30a3",
+     "suno_url": "https://suno.com/song/de1abc6b-0017-4d23-9703-524dc15f30a3",
+     "description": "another take of the same song; ends on a bed at about -34 dB and is cut off",
+     "loudness_lufs": -11.5,
+     "true_peak_dbtp": -1.0
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 322791,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.1,
+    "lra": 7.4,
+    "source_lufs": -14.0,
+    "source_true_peak_dbtp": -0.4,
+    "gain_db": 2.5,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -60.900001525878906,
+    "last_20ms_rms_db": -70.0,
+    "body_db": -16.5,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 2,
+   "title": "The Merchant",
+   "src": "audio/02-the-merchant.mp3",
+   "download": "audio/02-the-merchant.mp3",
+   "duration": 194.59,
+   "note": "Machine pick, take A of A/B",
+   "lyrics_file": "lyrics/02.txt",
+   "suno_id": "c52f739a-0606-43e6-aee3-351f625a555f",
+   "suno_url": "https://suno.com/song/c52f739a-0606-43e6-aee3-351f625a555f",
+   "selection": "Machine pick: take A, because all remaining endings are of the same kind, and this one is quieter (last 250 ms at -71 dB versus -62 dB on take B). Take B is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -71 dB).",
+    "Short dips below -55 dB around 164, 165 s (may be deliberate)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (B)",
+     "src": "audio/alt/02-the-merchant-take-b.mp3",
+     "duration": 179.04,
+     "suno_id": "1276d0f4-9357-435f-89d7-035c2ef578b8",
+     "suno_url": "https://suno.com/song/1276d0f4-9357-435f-89d7-035c2ef578b8",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -62 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.3
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 323989,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.3,
+    "lra": 5.9,
+    "source_lufs": -15.5,
+    "source_true_peak_dbtp": -0.0,
+    "gain_db": 4.4,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -71.0999984741211,
+    "last_20ms_rms_db": -64.19999694824219,
+    "body_db": -18.600000381469727,
+    "internal_silences_s": [
+     164.3,
+     164.4,
+     164.5,
+     164.6,
+     164.7,
+     164.8
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "title": "The Weaver's Daughter",
+   "src": "audio/03-the-weaver-s-daughter.mp3",
+   "download": "audio/03-the-weaver-s-daughter.mp3",
+   "duration": 243.67,
+   "note": "Machine pick, take B of A/B/C/D",
+   "lyrics_file": "lyrics/03.txt",
+   "suno_id": "4286ba8c-cf6f-49cc-8b38-58f8d58573c5",
+   "suno_url": "https://suno.com/song/4286ba8c-cf6f-49cc-8b38-58f8d58573c5",
+   "selection": "Machine pick: take B, because all remaining endings are of the same kind, and this one is quieter (last 250 ms at -70 dB versus -57 dB on take A; -58 dB on take C; -38 dB on take D). Takes A, C and D are the alternates.",
+   "selection_rule": "machine pick",
+   "winner_take": "B",
+   "liked": false,
+   "flags": [
+    "Short dips below -55 dB around 242, 243 s (may be deliberate).",
+    "The last seconds of the source (measured from 6 s to 1 s before the end) are much quieter than the same stretch on most of the album: about -33 dB RMS against a median of -23 dB, which points to a long fade-out or quiet outro.",
+    "Wide loudness range in the source (LRA 15.0 LU)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (A)",
+     "src": "audio/alt/03-the-weaver-s-daughter-take-a.mp3",
+     "duration": 245.69,
+     "suno_id": "2fbec321-2d6e-43cc-895e-4d65c259bca6",
+     "suno_url": "https://suno.com/song/2fbec321-2d6e-43cc-895e-4d65c259bca6",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -57 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.3
+    },
+    {
+     "label": "Other take (C)",
+     "src": "audio/alt/03-the-weaver-s-daughter-take-c.mp3",
+     "duration": 237.38,
+     "suno_id": "48d23450-b1b2-46ff-971f-215edfff51d0",
+     "suno_url": "https://suno.com/song/48d23450-b1b2-46ff-971f-215edfff51d0",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -58 dB, not cut off)",
+     "loudness_lufs": -11.6,
+     "true_peak_dbtp": -1.0
+    },
+    {
+     "label": "Other take (D)",
+     "src": "audio/alt/03-the-weaver-s-daughter-take-d.mp3",
+     "duration": 236.62,
+     "suno_id": "ec760730-6bd2-4274-873b-cfe275334367",
+     "suno_url": "https://suno.com/song/ec760730-6bd2-4274-873b-cfe275334367",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -38 dB, not cut off)",
+     "loudness_lufs": -11.6,
+     "true_peak_dbtp": -1.3
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 323186,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.2,
+    "lra": 14.2,
+    "source_lufs": -17.4,
+    "source_true_peak_dbtp": -2.3,
+    "gain_db": 6.4,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -69.5999984741211,
+    "last_20ms_rms_db": -67.69999694824219,
+    "body_db": -32.79999923706055,
+    "internal_silences_s": [
+     242.0,
+     242.1,
+     242.2,
+     242.3,
+     242.4,
+     242.5,
+     242.6
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "title": "Linen",
+   "src": "audio/04-linen.mp3",
+   "download": "audio/04-linen.mp3",
+   "duration": 213.53,
+   "note": "Machine pick, take B of A/B",
+   "lyrics_file": "lyrics/04.txt",
+   "suno_id": "411a18fa-9665-4622-927d-07fff828cd28",
+   "suno_url": "https://suno.com/song/411a18fa-9665-4622-927d-07fff828cd28",
+   "selection": "Machine pick: take B, because all remaining endings are of the same kind, and this one is quieter (last 250 ms at -69 dB versus -64 dB on take A). Take A is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "B",
+   "liked": false,
+   "flags": [],
+   "alternates": [
+    {
+     "label": "Other take (A)",
+     "src": "audio/alt/04-linen-take-a.mp3",
+     "duration": 212.64,
+     "suno_id": "cab199bd-1709-4c74-b3f7-634474a9953a",
+     "suno_url": "https://suno.com/song/cab199bd-1709-4c74-b3f7-634474a9953a",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -64 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.1
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 323635,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.1,
+    "lra": 4.7,
+    "source_lufs": -15.7,
+    "source_true_peak_dbtp": -2.0,
+    "gain_db": 4.2,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -69.19999694824219,
+    "last_20ms_rms_db": -65.5,
+    "body_db": -22.600000381469727,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 5,
+   "title": "The Priest",
+   "src": "audio/05-the-priest.mp3",
+   "download": "audio/05-the-priest.mp3",
+   "duration": 183.82,
+   "note": "Machine pick, take B of A/B",
+   "lyrics_file": "lyrics/05.txt",
+   "suno_id": "874c989f-738f-438d-a501-b019690a8537",
+   "suno_url": "https://suno.com/song/874c989f-738f-438d-a501-b019690a8537",
+   "selection": "Machine pick: take B, because all remaining endings are of the same kind, and this one is quieter (last 250 ms at -74 dB versus -36 dB on take A). Take A is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "B",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -74 dB)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (A)",
+     "src": "audio/alt/05-the-priest-take-a.mp3",
+     "duration": 193.34,
+     "suno_id": "abb8975b-57f0-4f28-920e-dd391a249338",
+     "suno_url": "https://suno.com/song/abb8975b-57f0-4f28-920e-dd391a249338",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -36 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.2
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 324223,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.3,
+    "lra": 5.6,
+    "source_lufs": -15.9,
+    "source_true_peak_dbtp": -0.7,
+    "gain_db": 4.7,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -73.9000015258789,
+    "last_20ms_rms_db": -70.0999984741211,
+    "body_db": -13.899999618530273,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 6,
+   "title": "Weigh It",
+   "src": "audio/06-weigh-it.mp3",
+   "download": "audio/06-weigh-it.mp3",
+   "duration": 157.7,
+   "note": "Machine pick, take A of A/B",
+   "lyrics_file": "lyrics/06.txt",
+   "suno_id": "0695d1fa-7407-4656-b14a-956a2ffd0dc9",
+   "suno_url": "https://suno.com/song/0695d1fa-7407-4656-b14a-956a2ffd0dc9",
+   "selection": "Machine pick: take A, because all remaining endings are of the same kind, and this one is quieter (last 250 ms at -52 dB versus -49 dB on take B). Take B is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Short dips below -55 dB around 146 s (may be deliberate)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (B)",
+     "src": "audio/alt/06-weigh-it-take-b.mp3",
+     "duration": 167.66,
+     "suno_id": "e0cc7f94-63e8-4238-8bef-1863cd032775",
+     "suno_url": "https://suno.com/song/e0cc7f94-63e8-4238-8bef-1863cd032775",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -49 dB, not cut off)",
+     "loudness_lufs": -11.6,
+     "true_peak_dbtp": -1.0
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 324922,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.2,
+    "lra": 5.3,
+    "source_lufs": -15.6,
+    "source_true_peak_dbtp": -4.2,
+    "gain_db": 4.1,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -52.29999923706055,
+    "last_20ms_rms_db": -51.70000076293945,
+    "body_db": -15.899999618530273,
+    "internal_silences_s": [
+     145.8
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "title": "A Face I Knew",
+   "src": "audio/07-a-face-i-knew.mp3",
+   "download": "audio/07-a-face-i-knew.mp3",
+   "duration": 212.83,
+   "note": "Machine pick, take A of A/B",
+   "lyrics_file": "lyrics/07.txt",
+   "suno_id": "19831b31-9d15-4256-95fe-b62b42994489",
+   "suno_url": "https://suno.com/song/19831b31-9d15-4256-95fe-b62b42994489",
+   "selection": "Machine pick: take A, because all remaining endings are of the same kind, and this one is quieter (last 250 ms at -46 dB versus -42 dB on take B). Take B is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Short dips below -55 dB around 83, 159, 160 s (may be deliberate).",
+    "Wide loudness range in the source (LRA 15.5 LU)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (B)",
+     "src": "audio/alt/07-a-face-i-knew-take-b.mp3",
+     "duration": 218.04,
+     "suno_id": "b7411597-2a9b-4cab-8311-8628418d43eb",
+     "suno_url": "https://suno.com/song/b7411597-2a9b-4cab-8311-8628418d43eb",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -42 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.1
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 323647,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.4,
+    "lra": 13.9,
+    "source_lufs": -20.4,
+    "source_true_peak_dbtp": -4.0,
+    "gain_db": 9.6,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -46.29999923706055,
+    "last_20ms_rms_db": -38.400001525878906,
+    "body_db": -27.200000762939453,
+    "internal_silences_s": [
+     83.4,
+     158.7,
+     158.8,
+     158.9,
+     159.0,
+     159.8,
+     159.9,
+     160.0
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "title": "Questions Without Answers",
+   "src": "audio/08-questions-without-answers.mp3",
+   "download": "audio/08-questions-without-answers.mp3",
+   "duration": 238.8,
+   "note": "Machine pick, take B of A/B/C",
+   "lyrics_file": "lyrics/08.txt",
+   "suno_id": "302986e3-7619-41c8-beea-1def26b97e67",
+   "suno_url": "https://suno.com/song/302986e3-7619-41c8-beea-1def26b97e67",
+   "selection": "Machine pick: take B, because its ending is cleaner: it ends quietly (last 250 ms at about -71 dB, not cut off), while take A ends on a bed at about -29 dB and is cut off. All remaining endings are of the same kind, and this one is quieter (last 250 ms at -71 dB versus -37 dB on take C). Takes A and C are the alternates.",
+   "selection_rule": "machine pick",
+   "winner_take": "B",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -71 dB).",
+    "Short dips below -55 dB around 237, 238 s (may be deliberate)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (A)",
+     "src": "audio/alt/08-questions-without-answers-take-a.mp3",
+     "duration": 223.82,
+     "suno_id": "1ac5ef1d-55db-47ed-9740-09405bde22a4",
+     "suno_url": "https://suno.com/song/1ac5ef1d-55db-47ed-9740-09405bde22a4",
+     "description": "another take of the same song; ends on a bed at about -29 dB and is cut off",
+     "loudness_lufs": -11.5,
+     "true_peak_dbtp": -1.2
+    },
+    {
+     "label": "Other take (C)",
+     "src": "audio/alt/08-questions-without-answers-take-c.mp3",
+     "duration": 258.5,
+     "suno_id": "8046afd8-9fe5-4efa-9a05-53d28cca4dae",
+     "suno_url": "https://suno.com/song/8046afd8-9fe5-4efa-9a05-53d28cca4dae",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -37 dB, not cut off)",
+     "loudness_lufs": -11.5,
+     "true_peak_dbtp": -1.1
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 323251,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.2,
+    "lra": 7.9,
+    "source_lufs": -16.6,
+    "source_true_peak_dbtp": -0.0,
+    "gain_db": 5.5,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -71.19999694824219,
+    "last_20ms_rms_db": -65.69999694824219,
+    "body_db": -26.0,
+    "internal_silences_s": [
+     237.3,
+     237.4,
+     237.5,
+     237.6,
+     237.7
+    ]
+   }
+  },
+  {
+   "n": 9,
+   "title": "The Mask Comes Off",
+   "src": "audio/09-the-mask-comes-off.mp3",
+   "download": "audio/09-the-mask-comes-off.mp3",
+   "duration": 195.36,
+   "note": "Machine pick, take P of P/A2",
+   "lyrics_file": "lyrics/09.txt",
+   "suno_id": "5fc34152-199f-4c22-a42d-6310898e891f",
+   "suno_url": "https://suno.com/song/5fc34152-199f-4c22-a42d-6310898e891f",
+   "selection": "Preferred take: take P, because it is the preferred take (the first Studio export). It does not clip and does not end cut off on a bed, so it was preferred. Take A2 is the alternate.",
+   "selection_rule": "preferred take",
+   "winner_take": "P",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -105 dB).",
+    "Short dips below -55 dB around 20 s (may be deliberate).",
+    "The last seconds of the source (measured from 6 s to 1 s before the end) are much quieter than the same stretch on most of the album: about -34 dB RMS against a median of -23 dB, which points to a long fade-out or quiet outro.",
+    "Wide loudness range in the source (LRA 15.7 LU).",
+    "A dip to about -180 dB lasting about 0.4 s, roughly 1.6 s before the end, then the music returns (possibly deliberate)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (A2)",
+     "src": "audio/alt/09-the-mask-comes-off-take-a2.mp3",
+     "duration": 195.36,
+     "suno_id": "725e02fb-cd0b-4f6f-b2ec-14a1f1a5891a",
+     "suno_url": "https://suno.com/song/725e02fb-cd0b-4f6f-b2ec-14a1f1a5891a",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -180 dB, not cut off)",
+     "loudness_lufs": -11.6,
+     "true_peak_dbtp": -1.3
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 323974,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.3,
+    "lra": 13.3,
+    "source_lufs": -16.1,
+    "source_true_peak_dbtp": -2.3,
+    "gain_db": 7.0,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -105.19999694824219,
+    "last_20ms_rms_db": -180.0,
+    "body_db": -34.0,
+    "internal_silences_s": [
+     19.6,
+     19.7,
+     19.8,
+     19.9,
+     20.0,
+     20.1,
+     20.2,
+     20.3
+    ]
+   }
+  }
+ ]
+}
